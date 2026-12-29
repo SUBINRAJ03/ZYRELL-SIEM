@@ -1,0 +1,51 @@
+# ZYRELL SIEM
+
+### Security Intelligence & Operations Platform
+
+ZYRELL is a personal SIEM engineering project developed to demonstrate practical cybersecurity skills in security monitoring, event ingestion, detection engineering and security operations.
+
+## Core Features
+
+- Windows security event ingestion
+- Linux security event ingestion
+- Suricata IDS integration
+- Network port-scan detection
+- Brute-force detection
+- Privilege-escalation detection
+- Centralized security event monitoring
+- Alert management and severity classification
+- Configurable detection rules
+- File security scanning using Microsoft Defender
+- SHA-256 file integrity tracking
+- Role-based access control and CSRF protection
+
+## Technology Stack
+
+- Python
+- FastAPI
+- SQLite
+- Scapy
+- Suricata
+- Microsoft Defender
+- HTML, CSS and JavaScript
+- pytest
+
+## Project Testing
+
+The project has an automated test suite. A development validation run on 24 December 2026 reported 401 collected tests, with the displayed test results passing.
+
+## Project Demonstration
+
+Screenshots and a project overview will be added to this repository.
+
+## Source Code
+
+The main ZYRELL source-code repository is maintained separately as a private repository.
+
+Source access can be arranged for interested recruiters upon request.
+
+## Developer
+
+**ALOSANAI SUBIN RAJ**
+
+Cybersecurity | SIEM | Security Operations | Detection Engineering
